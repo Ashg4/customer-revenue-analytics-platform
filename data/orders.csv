@@ -1,0 +1,41 @@
+order_id,customer_id,order_date,channel,region,order_status,gross_revenue,discount_amount,net_revenue,items_count,payment_method,ab_variant
+ORD-0001,C-0001,2024-01-03,Organic Search,Southeast,Completed,285.50,0.00,285.50,3,Credit Card,B
+ORD-0002,C-0003,2024-01-04,Email,Southeast,Completed,340.00,20.00,320.00,4,PIX,A
+ORD-0003,C-0005,2024-01-05,Organic Search,Southeast,Completed,260.00,0.00,260.00,2,Credit Card,B
+ORD-0004,C-0009,2024-01-06,Email,Southeast,Completed,295.00,0.00,295.00,3,Debit Card,A
+ORD-0005,C-0011,2024-01-08,Organic Search,Southeast,Completed,275.00,15.00,260.00,3,Credit Card,B
+ORD-0006,C-0013,2024-01-09,Email,Southeast,Completed,310.00,0.00,310.00,4,PIX,A
+ORD-0007,C-0017,2024-01-10,Email,Southeast,Completed,290.00,0.00,290.00,3,Credit Card,B
+ORD-0008,C-0006,2024-01-11,Paid Search,Midwest,Completed,195.00,0.00,195.00,2,PIX,A
+ORD-0009,C-0007,2024-01-12,Organic Search,Southeast,Completed,265.00,0.00,265.00,2,Credit Card,B
+ORD-0010,C-0001,2024-01-15,Organic Search,Southeast,Completed,310.00,0.00,310.00,3,Credit Card,B
+ORD-0011,C-0021,2024-01-16,Email,Southeast,Completed,280.00,0.00,280.00,3,PIX,A
+ORD-0012,C-0025,2024-01-17,Email,Southeast,Completed,295.00,0.00,295.00,3,Credit Card,B
+ORD-0013,C-0027,2024-01-18,Organic Search,Southeast,Completed,270.00,10.00,260.00,2,Debit Card,A
+ORD-0014,C-0023,2024-01-19,Organic Search,Southeast,Completed,280.00,0.00,280.00,3,Credit Card,B
+ORD-0015,C-0015,2024-01-22,Organic Search,South,Completed,225.00,0.00,225.00,2,PIX,A
+ORD-0016,C-0016,2024-01-23,Referral,Southeast,Completed,220.00,0.00,220.00,2,Credit Card,B
+ORD-0017,C-0029,2024-01-24,Email,Southeast,Completed,255.00,0.00,255.00,3,Credit Card,A
+ORD-0018,C-0019,2024-01-25,Organic Search,Southeast,Completed,265.00,0.00,265.00,2,PIX,B
+ORD-0019,C-0012,2024-01-26,Paid Search,Northeast,Completed,155.00,0.00,155.00,1,Credit Card,A
+ORD-0020,C-0003,2024-02-01,Email,Southeast,Completed,325.00,0.00,325.00,4,PIX,B
+ORD-0021,C-0001,2024-02-03,Organic Search,Southeast,Completed,298.00,0.00,298.00,3,Credit Card,A
+ORD-0022,C-0005,2024-02-05,Organic Search,Southeast,Completed,245.00,0.00,245.00,2,Debit Card,B
+ORD-0023,C-0009,2024-02-07,Email,Southeast,Completed,285.00,0.00,285.00,3,Credit Card,A
+ORD-0024,C-0013,2024-02-08,Email,Southeast,Completed,305.00,0.00,305.00,3,PIX,B
+ORD-0025,C-0011,2024-02-10,Organic Search,Southeast,Completed,270.00,0.00,270.00,2,Credit Card,A
+ORD-0026,C-0006,2024-02-12,Paid Search,Midwest,Completed,200.00,0.00,200.00,2,PIX,B
+ORD-0027,C-0017,2024-02-14,Email,Southeast,Completed,285.00,0.00,285.00,3,Credit Card,A
+ORD-0028,C-0025,2024-02-16,Email,Southeast,Completed,300.00,0.00,300.00,3,PIX,B
+ORD-0029,C-0021,2024-02-18,Email,Southeast,Completed,275.00,0.00,275.00,3,Credit Card,A
+ORD-0030,C-0027,2024-02-20,Organic Search,Southeast,Completed,260.00,0.00,260.00,2,Debit Card,B
+ORD-0031,C-0007,2024-02-22,Organic Search,Southeast,Completed,270.00,0.00,270.00,2,Credit Card,A
+ORD-0032,C-0023,2024-02-24,Organic Search,Southeast,Completed,275.00,0.00,275.00,3,PIX,B
+ORD-0033,C-0019,2024-02-26,Organic Search,Southeast,Completed,260.00,0.00,260.00,2,Credit Card,A
+ORD-0034,C-0016,2024-03-01,Referral,Southeast,Completed,215.00,0.00,215.00,2,PIX,B
+ORD-0035,C-0015,2024-03-03,Organic Search,South,Completed,230.00,0.00,230.00,2,Credit Card,A
+ORD-0036,C-0001,2024-03-05,Organic Search,Southeast,Completed,320.00,0.00,320.00,4,Credit Card,B
+ORD-0037,C-0003,2024-03-08,Email,Southeast,Completed,340.00,25.00,315.00,4,PIX,A
+ORD-0038,C-0005,2024-03-10,Organic Search,Southeast,Completed,255.00,0.00,255.00,2,Credit Card,B
+ORD-0039,C-0009,2024-03-12,Email,Southeast,Completed,290.00,0.00,290.00,3,Debit Card,A
+ORD-0040,C-0013,2024-03-14,Email,Southeast,Completed,310.00,0.00,310.00,4,PIX,B
